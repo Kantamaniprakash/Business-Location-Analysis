@@ -1,5 +1,9 @@
 # Business Location Analysis — Asian Food Joint Site Selection
 
+[![CI](https://github.com/Kantamaniprakash/Business-Location-Analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/Kantamaniprakash/Business-Location-Analysis/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://www.python.org/)
+
 > **Master's Capstone Project** | Business Analytics & GIS
 > Developed an analytical model with **96% accuracy** to determine the most profitable locations for an Asian food joint. Utilized ArcGIS Business Analyst–style demographic filtering across Ethnicity, Annual Income, Tapestry Segmentation, Age, Sex, and Gender.
 
@@ -156,8 +160,8 @@ business-location-analysis/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/business-location-analysis.git
-cd business-location-analysis
+git clone https://github.com/Kantamaniprakash/Business-Location-Analysis.git
+cd Business-Location-Analysis
 
 # 2. Create and activate a virtual environment
 python -m venv venv
